@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.simplerhino"
-    compileSdk = 35
+    namespace = "com.example.rhinodemo"
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.simplerhino"
-        minSdk = 24
-        targetSdk = 35
+        minSdk = 26
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
@@ -23,4 +23,8 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+}
+
+dependencies {
+    implementation(libs.rhino)
 }
