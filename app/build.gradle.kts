@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.rhinodemo"
+    namespace = "com.example.simplerhino"
     compileSdk = 36
 
     defaultConfig {
