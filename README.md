@@ -60,7 +60,7 @@ The project uses a Gradle version catalog. Add the Rhino dependency to
 
 ```toml
 [versions]
-rhino = "1.9.1"
+rhino = "1.9.3"
 
 [libraries]
 rhino = { module = "org.mozilla:rhino", version.ref = "rhino" }
