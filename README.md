@@ -1,7 +1,7 @@
 # Rhino Android Demo
 
 A minimal Android application that executes JavaScript locally using
-[Mozilla Rhino](https://github.com/mozilla/rhino) 1.9.1.
+[Mozilla Rhino](https://github.com/mozilla/rhino) 1.9.3.
 
 The app runs a small JavaScript program, calculates the sum and average of an
 array, and displays the result in a `TextView`.
@@ -9,7 +9,7 @@ array, and displays the result in a `TextView`.
 ## Features
 
 - Executes JavaScript inside an Android app
-- Uses Rhino 1.9.1
+- Uses Rhino 1.9.3
 - Runs Rhino in interpreted mode for Android compatibility
 - Displays JavaScript results directly in the UI
 - Uses a programmatic `TextView`, so no layout XML is required
@@ -30,7 +30,7 @@ array, and displays the result in a `TextView`.
 | Minimum SDK | 26 |
 | Target SDK | 36 |
 | Compile SDK | 36 |
-| Rhino version | 1.9.1 |
+| Rhino version | 1.9.3 |
 | Java compatibility | 17 |
 
 ## Getting Started
